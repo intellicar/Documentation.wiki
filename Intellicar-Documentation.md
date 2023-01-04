@@ -1,4 +1,3 @@
-# Intellicar Documentation
 ***  
 ## Flash Device Integration Documentation
 

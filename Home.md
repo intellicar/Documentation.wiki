@@ -8,7 +8,8 @@
  2. Android Documentation
        > [Android SDK Installation](https://github.com/intellicar/lafm_android_sdk)
        > [Android SDK Documentation](https://github.com/intellicar/lafm_android_sdk/wiki/v2)
- 3. [Backend Documentation](https://github.com/intellicar/Documentation/wiki/v1)
+ 3. Backend Documentation
+       > [Token Generation](https://github.com/intellicar/Documentation/wiki/v1)
 
 
 

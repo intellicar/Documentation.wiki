@@ -1,4 +1,4 @@
-***Welcome to the Intellicar Documentation***
+***Intellicar Bluetooth SDK Documentation***
 ***  
 ***Flash Device (LA5) Documentation***
 

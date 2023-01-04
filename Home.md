@@ -1,6 +1,6 @@
 ***Intellicar Bluetooth SDK Documentation***
 ***  
-***Flash Device (LA5) Documentation***
+***Bluetooth SDK integration with Flash Device***
 
  **1. iOS Documentation**
 

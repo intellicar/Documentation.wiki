@@ -2,13 +2,13 @@
 ***  
 ## Flash Device Integration Documentation
 
- **1. iOS Documentation**
+ **1. iOS BLE Documentation**
 
    * [iOS SDK Installation](https://github.com/intellicar/lafm_ios_sdk#installation)
 
    * [iOS SDK Documentation](https://github.com/intellicar/lafm_ios_sdk/wiki/v2)
   
- **2. Android Documentation**
+ **2. Android BLE Documentation**
 
    * [Android SDK Installation](https://github.com/intellicar/lafm_android_sdk#installation)
 

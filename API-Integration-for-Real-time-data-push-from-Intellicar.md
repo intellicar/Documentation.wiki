@@ -1,4 +1,10 @@
-## The data will be pushed in JSON format to client Endpoint. Below is the format of the request body
+## The data will be pushed in JSON format to the client Endpoint. Below is the format of the request body
+
+> __Note__ 
+1. Intellicar will push data to the client endpoint in real time (as and when we receive data from vehicle).
+2. Endpoint details and its credentials and any authorization to be shared by client team
+3. All times are in millisec epoch
+4. Any form of encoding on the json data can be accomodated as per Intellicar and client agreement.
 
 #### GPS module data example
 ```json
@@ -58,8 +64,4 @@
 
 
 
-### Note:
-#### Intellicar will push data to client endpoint in real time (as and when we receive data from vehicle).
-#### Endpoint details and its credentials and any authorization to be shared by client team
-#### All times are in millisec epoch
-#### Any form of encoding on the json data can be accomodated as per Intellicar and client agreement.
+

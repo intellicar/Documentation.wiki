@@ -27,5 +27,6 @@
 ## Intellicar to Client Data Pusher Documentation
 **1. Data Pusher Documentation**
 
-   * [Data Pusher Documentation](https://github.com/intellicar/Documentation/wiki/Intellicar-to-Client-Data-pusher-Documentation)
+   * [Real time Single beacon Data Pusher](https://github.com/intellicar/Documentation/wiki/API-Integration-for-Real-time-data-push-from-Intellicar)
+   * [Batch Data Pusher at Interval](https://github.com/intellicar/Documentation/wiki/API-Integration-for-Batch-data-push-from-Intellicar)
 ***

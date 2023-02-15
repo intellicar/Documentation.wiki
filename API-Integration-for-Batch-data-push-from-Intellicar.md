@@ -1,6 +1,6 @@
 ## The data will be pushed in JSON format to Client Endpoint. Below is the format of the request body.
 
-
+#### Batch Data Example 
 ```json
 {
 “bulkdata”: [
@@ -56,7 +56,7 @@
 }
 ```
 
-### GPS module data example
+#### GPS module data example
 ```json
 {
 	"vehicleno" : "VEHICLE_NO1",
@@ -83,7 +83,7 @@
 }
 ```
 
-### CAN module data example
+#### CAN module data example
 ```json
 {
 	"vehicleno" : "VEHICLE_NO1",
@@ -110,15 +110,15 @@
 }
 ```
 
-# Above is the sample structure of the CAN data, It will have other CAN metrics that we are receiving from the vehicle/device.
+### Above is the sample structures of the CAN and GPS data, It will have other metrics that we are receiving from the vehicle/device.
 
 
 
 
-# Note:
-## Intellicar will push data to client endpoint in batches with specific time interval.
-## Endpoint details and its credentials and any authorization to be shared by client team
-## All times are in millisec epoch
+### Note:
+#### Intellicar will push data to client endpoint in batches with specific time interval.
+#### Endpoint details and its credentials and any authorization to be shared by client team
+#### All times are in millisec epoch
 
 
 

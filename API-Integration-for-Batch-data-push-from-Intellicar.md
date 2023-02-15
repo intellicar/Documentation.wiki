@@ -1,4 +1,4 @@
-# The data will be pushed in JSON format to Client Endpoint. Below is the format of the request body.
+## The data will be pushed in JSON format to Client Endpoint. Below is the format of the request body.
 
 
 ```json
@@ -54,10 +54,10 @@
 },
 ]
 }
+```
 
-
-GPS module data example
-
+### GPS module data example
+```json
 {
 	"vehicleno" : "VEHICLE_NO1",
 	“type” : “gps”,
@@ -81,10 +81,10 @@ GPS module data example
 		"heading" : 98 
 		}
 }
+```
 
-
-CAN module data example
-
+### CAN module data example
+```json
 {
 	"vehicleno" : "VEHICLE_NO1",
 	“type” : “can”,
@@ -108,6 +108,7 @@ CAN module data example
 		“parameter5”: value5
 		},
 }
+```
 
 # Above is the sample structure of the CAN data, It will have other CAN metrics that we are receiving from the vehicle/device.
 

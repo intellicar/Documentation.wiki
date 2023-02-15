@@ -4,47 +4,47 @@
 ```json
 {
 "bulkdata": [
-	{
-		>  at timestamp t1 (will be part of module data)
+		{
+			"_comment": "at timestamp t1 (will be part of module data)"
 			"vehicleno": "VEHICLE_NO1",  
 			"type" : "gps",
-			"data" : {}
+			"data" : {.....}
         },
         {
-	        -> at timestamp t2
+	        "_comment": "at timestamp t2"
 			"vehicleno": "VEHICLE_NO1",
 			"type" : "can",
-			"data" : {}
+			"data" : {.....}
         },
         {
-	        - at timestamp t2
+	        "_comment": "at timestamp t2"
 			"vehicleno": "VEHICLE_NO2",  
 			"type" : "gps",
-			"data" : {}
+			"data" : {.....}
         },
         {
-	        - at timestamp t3
+	        "_comment": "at timestamp t3"
 			"vehicleno": "VEHICLE_NO2",
 			"type" : "can",
-			"data" : {}
+			"data" : {.....}
         },
         {
-	        - at timestamp t3
+	        "_comment": "at timestamp t3"
 			"vehicleno": "VEHICLE_NO3",  
 			"type" : "gps",
-			"data" : {}
+			"data" : {.....}
         },
         {
-            - at timestamp t4
+            "_comment": "at timestamp t4"
 			"vehicleno": "VEHICLE_NO4",
 			"type" : "can",
-			"data" : {}
+			"data" : {.....}
         },
         {
-	        - at timestamp t5
+	        "_comment": "at timestamp t5"
 			"vehicleno": "VEHICLE_NO1",  
 			"type" : "gps",
-			"data" : {}
+			"data" : {.....}
         }
     ]
 }
@@ -56,21 +56,21 @@
 	"vehicleno" : "VEHICLE_NO1",
 	"type" : "gps",
 	"data" :  {
-        - epoch milliseconds
+        "_comment": "epoch milliseconds"
 		"time" : 1612092829000, 
 		"latitude" : 12.964287,
 		"longitude" : 77.591894,
 
-        - meters
+        "_comment": "meters"
 		"altitude" : 815,
 
-		- kmph
+		"_comment": "kmph"
 		"speed" : 23, 
 
-		- 0: ignition_off, 1: ignitoin_on
+		"_comment": "0: ignition_off, 1: ignitoin_on"
 		"ignstatus" : 0, 
 
-		- 0 : 359 degrees where 0 points to your north
+		"_comment": "0 : 359 degrees where 0 points to your north"
 		"heading" : 98 
 	}
 }
@@ -82,22 +82,22 @@
 	"vehicleno" : "VEHICLE_NO1",
 	"type" : "can",
 	"can" : {
-	    - epoch milliseconds
+	    "_comment": "epoch milliseconds"
 		"time" : 1612092829000,
 
-		- kmph
+		"_comment": "kmph"
 		"speed" : 45,
 
-		- Engine RPM
+		"_comment": "Engine RPM"
 		"rpm" : 4580,
 
-		- Engine Coolant Temperature in degrees celsius
+		"_comment": "Engine Coolant Temperature in degrees celsius"
 		"ect" : 86,
 
-		- other parameter 4
+		"_comment": "other parameter 4"
 		"parameter4": "value4",
 
-		- other parameter 5
+		"_comment": "other parameter 5"
 		"parameter5": "value5"
 	}
 }

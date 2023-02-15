@@ -112,3 +112,4 @@
 #### Intellicar will push data to client endpoint in either specific batche size or random batch size with specific time interval based on Intellicar and Client agreement.
 #### Endpoint details and its credentials and any authorization to be shared by client team
 #### All times are in millisec epoch
+#### Any form of encoding on the json data can be accomodated as per Intellicar and client agreement.

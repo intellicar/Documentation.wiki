@@ -3,56 +3,50 @@
 #### Batch Data Example 
 ```json
 {
-“bulkdata”: [
+"bulkdata": [
 		{
-			/* at timestamp t1 (will be part of module data)*/
-			“vehicleno”: “VEHICLE_NO1”,  
-			“type” : “gps” .
-			“data” : {.....},
-},
-{
-	/* at timestamp t2 */
-				“vehicleno”: “VEHICLE_NO1”,
-			“type” : “can” ,
-			“data” : {.....}
-},
-{
-	/* at timestamp t2 */
-				“vehicleno”: “VEHICLE_NO2”,
-			“type” : “gps”,
-			“data” : {.....}
-},
-{
-	/* at timestamp t3 */
-				“vehicleno”: “VEHICLE_NO2”,
-			“type” : “can”,
-			“data” : {.....}
-},
-{
-	/* at timestamp t3 */
-				“vehicleno”: “VEHICLE_NO3”,
-			“type” : “gps”,
-			“data” : {.....}
-},
-{
-/* at timestamp t4 */
-				“vehicleno”: “VEHICLE_NO4”,
-			“type” : “can”,
-			“data” : {.....}
-},
-{
-	/* at timestamp t5 */
-			“vehicleno”: “VEHICLE_NO1”,
-			“type” : “gps”,
-			“data” : {.....}
-},
-{
-	/* at timestamp t6 */
-				“vehicleno”: “VEHICLE_NO3”,
-			“type” : “can”,
-			“data” : {.....}
-},
-]
+			- at timestamp t1 (will be part of module data)
+			"vehicleno": "VEHICLE_NO1",  
+			"type" : "gps",
+			"data" : {.....}
+        },
+        {
+	        - at timestamp t2
+			"vehicleno": "VEHICLE_NO1",
+			"type" : "can",
+			"data" : {.....}
+        },
+        {
+	        - at timestamp t2
+			"vehicleno": "VEHICLE_NO2",  
+			"type" : "gps",
+			"data" : {.....}
+        },
+        {
+	        - at timestamp t3
+			"vehicleno": "VEHICLE_NO2",
+			"type" : "can",
+			"data" : {.....}
+        },
+        {
+	        - at timestamp t3
+			"vehicleno": "VEHICLE_NO3",  
+			"type" : "gps",
+			"data" : {.....}
+        },
+        {
+            - at timestamp t4
+			"vehicleno": "VEHICLE_NO4",
+			"type" : "can",
+			"data" : {.....}
+        },
+        {
+	        - at timestamp t5
+			"vehicleno": "VEHICLE_NO1",  
+			"type" : "gps",
+			"data" : {.....}
+        }
+    ]
 }
 ```
 
@@ -60,26 +54,25 @@
 ```json
 {
 	"vehicleno" : "VEHICLE_NO1",
-	“type” : “gps”,
+	"type" : "gps",
 	"data" :  {
-/* epoch milliseconds */
+        - epoch milliseconds
 		"time" : 1612092829000, 
-
-			"latitude" : 12.964287,
+		"latitude" : 12.964287,
 		"longitude" : 77.591894,
 
- /* meters */
+        - meters
 		"altitude" : 815,
 
-			/* kmph */
+		- kmph
 		"speed" : 23, 
 
-			/* 0: ignition_off, 1: ignitoin_on */
+		- 0: ignition_off, 1: ignitoin_on
 		"ignstatus" : 0, 
 
-			/* 0 - 359 degrees where 0 points to your north */
+		- 0 : 359 degrees where 0 points to your north
 		"heading" : 98 
-		}
+	}
 }
 ```
 
@@ -87,26 +80,26 @@
 ```json
 {
 	"vehicleno" : "VEHICLE_NO1",
-	“type” : “can”,
+	"type" : "can",
 	"can" : {
-	/* epoch milliseconds */
-			"time" : 1612092829000,
+	    - epoch milliseconds
+		"time" : 1612092829000,
 
-			/* kmph */
+		- kmph
 		"speed" : 45,
 
-		/* Engine RPM */
-			"rpm" : 4580,
+		- Engine RPM
+		"rpm" : 4580,
 
-			/* Engine Coolant Temperature in degrees celsius */
+		- Engine Coolant Temperature in degrees celsius
 		"ect" : 86,
 
-		/* other parameter 4 */
-		“parameter4”: value4,
+		- other parameter 4
+		"parameter4": "value4",
 
-		/* other parameter 5 */
-		“parameter5”: value5
-		},
+		- other parameter 5
+		"parameter5": "value5"
+	}
 }
 ```
 
@@ -116,10 +109,6 @@
 
 
 ### Note:
-#### Intellicar will push data to client endpoint in batches with specific time interval.
+#### Intellicar will push data to client endpoint in either specific batche size or random batch size with specific time interval based on Intellicar and Client agreement.
 #### Endpoint details and its credentials and any authorization to be shared by client team
 #### All times are in millisec epoch
-
-
-
-

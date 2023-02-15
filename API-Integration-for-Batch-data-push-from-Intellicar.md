@@ -8,43 +8,43 @@
 		- at timestamp t1 (will be part of module data)
 			"vehicleno": "VEHICLE_NO1",  
 			"type" : "gps",
-			"data" : {.....}
+			"data" : {}
         },
         {
 	        - at timestamp t2
 			"vehicleno": "VEHICLE_NO1",
 			"type" : "can",
-			"data" : {.....}
+			"data" : {}
         },
         {
 	        - at timestamp t2
 			"vehicleno": "VEHICLE_NO2",  
 			"type" : "gps",
-			"data" : {.....}
+			"data" : {}
         },
         {
 	        - at timestamp t3
 			"vehicleno": "VEHICLE_NO2",
 			"type" : "can",
-			"data" : {.....}
+			"data" : {}
         },
         {
 	        - at timestamp t3
 			"vehicleno": "VEHICLE_NO3",  
 			"type" : "gps",
-			"data" : {.....}
+			"data" : {}
         },
         {
             - at timestamp t4
 			"vehicleno": "VEHICLE_NO4",
 			"type" : "can",
-			"data" : {.....}
+			"data" : {}
         },
         {
 	        - at timestamp t5
 			"vehicleno": "VEHICLE_NO1",  
 			"type" : "gps",
-			"data" : {.....}
+			"data" : {}
         }
     ]
 }

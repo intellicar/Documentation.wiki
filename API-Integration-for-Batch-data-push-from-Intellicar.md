@@ -4,8 +4,8 @@
 ```json
 {
 "bulkdata": [
-		{
-			- at timestamp t1 (will be part of module data)
+	{
+		- at timestamp t1 (will be part of module data)
 			"vehicleno": "VEHICLE_NO1",  
 			"type" : "gps",
 			"data" : {.....}

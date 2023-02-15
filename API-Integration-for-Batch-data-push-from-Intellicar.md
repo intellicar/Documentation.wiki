@@ -4,47 +4,47 @@
 ```json
 {
 "bulkdata": [
-		{
-			"_comment": "at timestamp t1 (will be part of module data)"
-			"vehicleno": "VEHICLE_NO1",  
-			"type" : "gps",
-			"data" : {.....}
+	{
+		"_comment": "at timestamp t1 (will be part of module data)"
+		"vehicleno": "VEHICLE_NO1",  
+		"type" : "gps",
+		"data" : {}
         },
         {
 	        "_comment": "at timestamp t2"
-			"vehicleno": "VEHICLE_NO1",
-			"type" : "can",
-			"data" : {.....}
+		"vehicleno": "VEHICLE_NO1",
+		"type" : "can",
+		"data" : {}
         },
         {
 	        "_comment": "at timestamp t2"
-			"vehicleno": "VEHICLE_NO2",  
-			"type" : "gps",
-			"data" : {.....}
+		"vehicleno": "VEHICLE_NO2",  
+		"type" : "gps",
+		"data" : {}
         },
         {
 	        "_comment": "at timestamp t3"
-			"vehicleno": "VEHICLE_NO2",
-			"type" : "can",
-			"data" : {.....}
+		"vehicleno": "VEHICLE_NO2",
+		"type" : "can",
+		"data" : {}
         },
         {
 	        "_comment": "at timestamp t3"
-			"vehicleno": "VEHICLE_NO3",  
-			"type" : "gps",
-			"data" : {.....}
+		"vehicleno": "VEHICLE_NO3",  
+		"type" : "gps",
+		"data" : {}
         },
         {
-            "_comment": "at timestamp t4"
-			"vehicleno": "VEHICLE_NO4",
-			"type" : "can",
-			"data" : {.....}
+                "_comment": "at timestamp t4"
+		"vehicleno": "VEHICLE_NO4",
+		"type" : "can",
+		"data" : {}
         },
         {
 	        "_comment": "at timestamp t5"
-			"vehicleno": "VEHICLE_NO1",  
-			"type" : "gps",
-			"data" : {.....}
+		"vehicleno": "VEHICLE_NO1",  
+		"type" : "gps",
+		"data" : {}
         }
     ]
 }
@@ -56,12 +56,12 @@
 	"vehicleno" : "VEHICLE_NO1",
 	"type" : "gps",
 	"data" :  {
-        "_comment": "epoch milliseconds"
+                "_comment": "epoch milliseconds"
 		"time" : 1612092829000, 
 		"latitude" : 12.964287,
 		"longitude" : 77.591894,
 
-        "_comment": "meters"
+                "_comment": "meters"
 		"altitude" : 815,
 
 		"_comment": "kmph"
@@ -82,7 +82,7 @@
 	"vehicleno" : "VEHICLE_NO1",
 	"type" : "can",
 	"can" : {
-	    "_comment": "epoch milliseconds"
+	        "_comment": "epoch milliseconds"
 		"time" : 1612092829000,
 
 		"_comment": "kmph"

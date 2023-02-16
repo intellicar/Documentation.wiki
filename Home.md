@@ -21,7 +21,7 @@
 ## Intellicar Standard API Documentation
 **1. Standard API Documentation**
 
-   * [Standard API Documentation](https://github.com/intellicar/StandardAPIDoc/blob/main/StandardAPIDoc.md)
+   * [Standard API Documentation](https://github.com/intellicar/Documentation/wiki/Standard-APIs-Docs)
 ***  
 
 ## Intellicar to Client Data Pusher Documentation

@@ -1,11 +1,10 @@
 ## The data will be pushed in JSON format to Client Endpoint. Below is the format of the request body.
 
 > __Note__ For more information add a **|** then info
- 1. Intellicar will push data to the client endpoint in either a specific batch size or a random batch size with a particular interval of time based on 
- 2. Intellicar and Client agreement.
- 3. Endpoint details and their credentials and any authorization to be shared by the client team
- 4. All times are in millisecond epoch
- 5. Any form of encoding on the JSON data can be accommodated as per Intellicar and client agreement.
+ 1. Intellicar will push data to the client endpoint in either a specific batch size or a random batch size with a particular interval of time based on Intellicar and Client agreement.
+ 2. Endpoint details and their credentials and any authorization to be shared by the client team
+ 3. All times are in millisecond epoch
+ 4. Any form of encoding on the JSON data can be accommodated as per Intellicar and client agreement.
 #### Batch Data Example 
 ```json
 {

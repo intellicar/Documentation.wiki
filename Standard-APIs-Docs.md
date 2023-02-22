@@ -541,7 +541,7 @@ Reponse bodies conform to the following structure:
  
 ### Get BleTag History Information
 **Restricted/Subject to availability of CAN data**
-**Upto 7 days worth of data can be queried**
+**and Maximum of 7 days worth of data can be queried**
 #### BleTag History data 
  - BleTag History data can be obtained using the following API:
  ```bash
@@ -555,7 +555,7 @@ Reponse bodies conform to the following structure:
        "status": "SUCCESS|FAILURE",
        "data": [
          {
-            "time": epoch-utc,
+            "time": "epoch-utc",
             "hall1_detected1": "<val>",
             "hall2_detected1": "<val>",
             "humi1": "<val>",
@@ -564,7 +564,7 @@ Reponse bodies conform to the following structure:
             "temp1": "<val>"
         },
         {
-            "time": epoch-utc,
+            "time": "epoch-utc",
             "hall1_detected1": "<val>",
             "hall2_detected1": "<val>",
             "humi1": "<val>",
@@ -573,7 +573,7 @@ Reponse bodies conform to the following structure:
             "temp1": "<val>"
         },
         {
-            "time": epoch-utc,
+            "time": "epoch-utc",
             "hall1_detected1": "<val>",
             "hall2_detected1": "<val>",
             "humi1": "<val>",

@@ -539,3 +539,51 @@ Reponse bodies conform to the following structure:
     }
  ```
  
+### Get BleTag History Information
+**Restricted/Subject to availability of CAN data**
+**Upto 7 days worth of data can be queried**
+#### BleTag History data 
+ - BleTag History data can be obtained using the following API:
+ ```bash
+    curl https://apiplatform.intellicar.in/api/standard/getbletagshistory \
+        --header 'Content-Type: application/json' \
+        --data '{"token": "<token>", "vehicleno": "<vehicleno>", "starttime": "<epoch-utc>", "endtime": "<epoch-utc>"}'
+ ```
+ - Response structure:
+ ```json
+    {
+       "status": "SUCCESS|FAILURE",
+       "data": [
+         {
+            "time": epoch-utc,
+            "hall1_detected1": "<val>",
+            "hall2_detected1": "<val>",
+            "humi1": "<val>",
+            "lux1": "<val>",
+            "mov_detected1": "<val>",
+            "temp1": "<val>"
+        },
+        {
+            "time": epoch-utc,
+            "hall1_detected1": "<val>",
+            "hall2_detected1": "<val>",
+            "humi1": "<val>",
+            "lux1": "<val>",
+            "mov_detected1": "<val>",
+            "temp1": "<val>"
+        },
+        {
+            "time": epoch-utc,
+            "hall1_detected1": "<val>",
+            "hall2_detected1": "<val>",
+            "humi1": "<val>",
+            "lux1": "<val>",
+            "mov_detected1": "<val>",
+            "temp1": "<val>"
+        }
+         ]
+       "err": "<err>",
+       "msg": "<msg>"
+    }
+ ```
+ 

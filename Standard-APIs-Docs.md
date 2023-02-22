@@ -540,7 +540,7 @@ Reponse bodies conform to the following structure:
  ```
  
 ### Get BleTag History Information
-**Restricted/Subject to availability of CAN data**
+**Restricted/Subject to availability of BleTag data**
 **and Maximum of 7 days worth of data can be queried**
 #### BleTag History data 
  - BleTag History data can be obtained using the following API:

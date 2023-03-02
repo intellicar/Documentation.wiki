@@ -16,7 +16,7 @@ timeout - the timeout value in seconds (Integer)
 The callback method allows you to define a callback function that will be called when the tag is found. The tag data will be passed to the callback function in JSON format.
 
 ```
-FlashTAG.callback{ json ->
+FlashTAG.callbackHandler = { json ->
     println(json)
 }
 ```

@@ -3,12 +3,10 @@
 ## 1. Start 
 The start() method allows you to start scanning for a tag with a specified timeout. Once the tag is found, data is sent to the callback and the scan stops. If the timeout is reached before the tag is found, the start() method is called again.
 ```
-FlashTag.start(timeout:<TIME_OUT>)
+FlashTag.start(deviceId: <String>, timeout:<Long>)
 ```
 Parameters
 timeout - the timeout value in seconds (Integer)
-
-(if the timeout is set to 0 it will only scan once and stops)
 
 
 ## 2. Callback 

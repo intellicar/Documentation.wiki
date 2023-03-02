@@ -18,6 +18,11 @@
    * [Token Generation](https://github.com/intellicar/Documentation/wiki/Flash_backend_doc_v1)
 ***  
 
+## Flash BLE Tag SDK Documentation
+**1. Android Flash BLE Documentation**
+   * [Flash Tag Documentation](https://github.com/intellicar/Documentation/wiki/Flash-Tag-Device-Integration-Documentation)
+*** 
+
 ## Intellicar Standard API Documentation
 **1. Standard API Documentation**
 

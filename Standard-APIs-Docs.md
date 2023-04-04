@@ -407,10 +407,11 @@ Reponse bodies conform to the following structure:
  #### Vehicle Immob/Mob
  - Vehicle can be Immobilised using the following API:
  - Note: 'type' field in data is optional, by default crank immobilize command will be triggered.
+ - Note: 'immediate' field in data is optional, by default it is taken as false, this field is only effective for Flash device Ign Immob, immediate - true will ign immobilize vehicle immediately even if vehicle has ign ON and running, immediate - false will wait for vehicle ign off to ign immobilize
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/immobilize \
          --header 'Content-Type: application/json' \
-         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge>", "token": "<token>"}'
+         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge>", "token": "<token>" , "immediate": <false|true>}'
  ```
  - Response structure:
  ```json

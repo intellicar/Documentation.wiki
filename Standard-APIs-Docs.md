@@ -294,8 +294,7 @@ Reponse bodies conform to the following structure:
            },
            "<vehicleno>": {
                "distance": "<distance-travelled>"
-           },
-           ...
+           }
        },
        "err": "<err>",
        "msg": "<msg>"

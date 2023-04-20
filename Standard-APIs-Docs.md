@@ -276,7 +276,7 @@ Reponse bodies conform to the following structure:
 #### Distance Travelled Bulk
  - Distance travelled in Bulk can be obtained using the following API:
 
- **Vehicleno field in data is optional, if not provided data for all the vehicles under that user will be provided**
+ **Vehicleno field in data is optional, if not provided, then data for all the vehicles under the user will be provided**
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/getdistancebulk \
         --header 'Content-Type: application/json' \

@@ -273,6 +273,34 @@ Reponse bodies conform to the following structure:
        "msg": "<msg>"
     }
  ```
+#### Distance Travelled Bulk
+ - Distance travelled in Bulk can be obtained using the following API:
+ **Vehicleno field in data is optional, if not provided data for all the vehicles under that user will be provided**
+ ```bash
+    curl https://apiplatform.intellicar.in/api/standard/getdistancebulk \
+        --header 'Content-Type: application/json' \
+        --data '{"token": "<token>", "vehicleno": "<vehicleno>" / ["<vehicleno>","<vehicleno>","<vehicleno>",...], "starttime": "<epoch-utc>", "endtime": "<epoch-utc>"}'
+ ```
+- Response structure:
+ ```json
+    {
+       "status": "SUCCESS|FAILURE",
+       "data": {
+           "<vehicleno>": {
+               "distance": "<distance-travelled>"
+           },
+           "<vehicleno>": {
+               "distance": "<distance-travelled>"
+           },
+           "<vehicleno>": {
+               "distance": "<distance-travelled>"
+           },
+           ...
+       },
+       "err": "<err>",
+       "msg": "<msg>"
+    }
+ ```
 ### Fuel Information
 **Restricted/Subject to availability of CAN data**
 #### Fuel History

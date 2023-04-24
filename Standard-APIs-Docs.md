@@ -286,17 +286,20 @@ Reponse bodies conform to the following structure:
  ```json
     {
        "status": "SUCCESS|FAILURE",
-       "data": {
-           "<vehicleno>": {
-               "distance": "<distance-travelled>"
+       "data": [
+           {
+               "distance": "<distance-travelled>",
+               "vehicleno": "<vehicleno>"
            },
-           "<vehicleno>": {
-               "distance": "<distance-travelled>"
+           {
+               "distance": "<distance-travelled>",
+               "vehicleno": "<vehicleno>"
            },
-           "<vehicleno>": {
-               "distance": "<distance-travelled>"
+           {
+               "distance": "<distance-travelled>",
+               "vehicleno": "<vehicleno>"
            }
-       },
+       ],
        "err": "<err>",
        "msg": "<msg>"
     }

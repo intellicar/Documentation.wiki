@@ -357,7 +357,7 @@ Reponse bodies conform to the following structure:
 #### Last Fuel Status
  - Last fuel status can be obtained using the following API:
  ```bash
-    curl https://apiplatform.intellicar.in/api/standard/getfuelstatus \
+    curl https://apiplatform.intellicar.in/api/standard/getlastfuelstatus \
         --header 'Content-Type: application/json' \
         --data '{"token": "<token>", "vehicleno": "<vehicleno>"}'
  ```

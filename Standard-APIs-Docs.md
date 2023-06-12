@@ -619,3 +619,54 @@ Reponse bodies conform to the following structure:
     }
  ```
  
+### Vehicle Bulk Lock and Unlock
+#### Vehicle bulk Lock 
+ - Bulk lock can be performed using the following API:
+ ```bash
+    curl https://apiplatform.intellicar.in/api/standard/lock \
+        --header 'Content-Type: application/json' \
+        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]'
+ ```
+ - Response structure:
+ ```json
+    {
+       "status": "SUCCESS|FAILURE",
+       "data": {
+          "LockCmndSentSuccess": [
+             "<vehicleno>",
+             "<vehicleno>"
+          ],
+          "LockCmndSentFailure": [
+             "<vehicleno>"
+          ]
+       },
+       "err": "<err>",
+       "msg": "<msg>"
+    }
+ ```
+ #### Vehicle bulk Unlock 
+ - Bulk unlock can be performed using the following API:
+ ```bash
+    curl https://apiplatform.intellicar.in/api/standard/unlock \
+        --header 'Content-Type: application/json' \
+        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]'
+ ```
+ - Response structure:
+ ```json
+    {
+       "status": "SUCCESS|FAILURE",
+       "data": {
+          "UnlockCmndSentSuccess": [
+             "<vehicleno>",
+             "<vehicleno>"
+          ],
+          "UnlockCmndSentFailure": [
+             "<vehicleno>"
+          ]
+       },
+       "err": "<err>",
+       "msg": "<msg>"
+    }
+ ```
+
+

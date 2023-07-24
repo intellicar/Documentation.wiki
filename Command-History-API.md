@@ -202,12 +202,15 @@ ignstatus - Ignition status of vehicle at the current point of time
 **lastcommtime** - Last communication time of the device
 
 **vehspeed** - Vehicle speed at the current point of time
-
-**devstate** - Device state at the current point of time
-
-
-
 ```
+```
+ **devstate** - Device state at the current point of time
+       1. pullout
+       2. noncomm 
+       3. running 
+       4. stopped
+```
+
 ```
 **cmdstatus** - Current state of the command. Below are the different commands:
 

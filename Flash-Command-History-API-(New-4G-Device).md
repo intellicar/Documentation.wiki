@@ -215,19 +215,19 @@ curl 'https://apiplatform.intellicar.in/api/commands/getvehiclehistory' \
 
 **cmdstatus** - Current state of the command. Below are the different commands:
 
-**CMD_PICKED_UP_BY_SERVER** - Command received by the server
+> **CMD_PICKED_UP_BY_SERVER** - Command received by the server
 
-**CMD_SENT_TO_DEVICE_BY_SERVER** - Command sent to the device by the server
+> **CMD_SENT_TO_DEVICE_BY_SERVER** - Command sent to the device by the server
 
-**DEVICE_CMD_EXECUTION_STARTED** - Device started command execution
+> **DEVICE_CMD_EXECUTION_STARTED** - Device started command execution
 
-**DEVICE_CMD_EXECUTION_INPROG** - Command execution is in progress 
+> **DEVICE_CMD_EXECUTION_INPROG** - Command execution is in progress 
 
-**DEVICE_CMD_EXECUTION_SUCCESS** - Command executed successfully
+> **DEVICE_CMD_EXECUTION_SUCCESS** - Command executed successfully
 
-**DEVICE_CMD_EXECUTION_FAILED** - Command execution failed
+> **DEVICE_CMD_EXECUTION_FAILED** - Command execution failed
 
-**CMD_DROPPED_BY_SERVER** - Command execution validity has expired (1hr - configurable)  
+> **CMD_DROPPED_BY_SERVER** - Command execution validity has expired (1hr - configurable)  
 
 
 

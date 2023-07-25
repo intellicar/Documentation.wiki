@@ -181,9 +181,9 @@ curl 'https://apiplatform.intellicar.in/api/commands/getvehiclehistory' \
   "msg": "Command history fetched successfully"
 }
 ```
-```
+
 **View from Track**
-ignstatus - Ignition status of vehicle at the current point of time
+**ignstatus** - Ignition status of vehicle at the current point of time
 
 **islocked** - Lock status of the vehicle at the current point of time
 
@@ -202,16 +202,17 @@ ignstatus - Ignition status of vehicle at the current point of time
 **lastcommtime** - Last communication time of the device
 
 **vehspeed** - Vehicle speed at the current point of time
-```
-```
+
+
  **devstate** - Device state at the current point of time
+```
        1. pullout
        2. noncomm 
        3. running 
        4. stopped
 ```
 
-```
+
 **cmdstatus** - Current state of the command. Below are the different commands:
 
 **CMD_PICKED_UP_BY_SERVER** - Command received by the server
@@ -228,7 +229,7 @@ ignstatus - Ignition status of vehicle at the current point of time
 
 **CMD_DROPPED_BY_SERVER** - Command execution validity has expired (1hr - configurable)  
 
-```
+
 
 `Note`
 Retry logic by server is set for 10s for 5 retry (configurable)

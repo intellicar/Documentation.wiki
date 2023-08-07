@@ -2,7 +2,7 @@
 ## Table of Contents
 1. [Getting Started](#getting-started)
 2. [Conventions](#conventions)
-3. [Rate Limit] (#rate-limt)
+3. [Rate Limit](#rate-limt)
 4. [Common API parameters defined](#common-api-parameters-defined)
 5. [APIs](#apis)
     1. [Access Control](#access-control)

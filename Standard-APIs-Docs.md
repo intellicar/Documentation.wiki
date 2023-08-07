@@ -668,5 +668,15 @@ Reponse bodies conform to the following structure:
        "msg": "<msg>"
     }
  ```
+### Rate Limt
+
+| API Type           | No of API calls/vehicle/day |
+|--------------------|-----------------------------|
+| History Data API's | 24/vehicle/day              |
+| Latest Data API's  | 720/vehicle/day             |
+
+- Note
+For example, if the rate limiter is set to "720 API calls/vehicle/day," it means that each vehicle can only make up to 720 API calls per day. 
 
 
+ 

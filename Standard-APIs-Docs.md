@@ -2,8 +2,9 @@
 ## Table of Contents
 1. [Getting Started](#getting-started)
 2. [Conventions](#conventions)
-3. [Common API parameters defined](#common-api-parameters-defined)
-4. [APIs](#apis)
+3. [APIs Rate Limit] (#rate-limt)
+4. [Common API parameters defined](#common-api-parameters-defined)
+5. [APIs](#apis)
     1. [Access Control](#access-control)
     2. [Administrative](#administrative)
     3. [Location Information](#location-information)
@@ -40,6 +41,15 @@ Reponse bodies conform to the following structure:
   be from a minute ago or from a year ago depending on various factors.
 - Some APIs are subject to the **availability of the data**.
 - These APIs are marked as **Restricted** right below the API group heading.
+
+## Rate Limt
+
+- | API Type           | No of API calls/vehicle/day |
+  |--------------------|-----------------------------|
+  | History Data API's | 24/vehicle/day              |
+  | Latest Data API's  | 720/vehicle/day             |
+  
+  Note: For example, if the rate limiter is set to "720 API calls/vehicle/day," it means that each vehicle can only make up to 720 API calls per day.
 
 ## Common API parameters defined
 - `vehicleno` - Represents the vehicle registration number
@@ -667,16 +677,7 @@ Reponse bodies conform to the following structure:
        "err": "<err>",
        "msg": "<msg>"
     }
- ```
-### Rate Limt
-
-| API Type           | No of API calls/vehicle/day |
-|--------------------|-----------------------------|
-| History Data API's | 24/vehicle/day              |
-| Latest Data API's  | 720/vehicle/day             |
-
-- Note
-For example, if the rate limiter is set to "720 API calls/vehicle/day," it means that each vehicle can only make up to 720 API calls per day. 
+ ``` 
 
 
  

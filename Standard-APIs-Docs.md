@@ -43,7 +43,6 @@ Reponse bodies conform to the following structure:
 - These APIs are marked as **Restricted** right below the API group heading.
 
 ## Rate Limt
-
 - | API Type           | No of API calls/vehicle/day |
   |--------------------|-----------------------------|
   | History Data API's | 24/vehicle/day              |

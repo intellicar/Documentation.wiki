@@ -37,7 +37,7 @@
 {
 	"vehicleno" : "VEHICLE_NO1",
 	"type" : "can",
-	"can" : {
+	"data" : {
 	        "_comment": "epoch milliseconds"
 		"time" : 1612092829000,
 

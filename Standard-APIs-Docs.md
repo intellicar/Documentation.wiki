@@ -388,7 +388,7 @@ Reponse bodies conform to the following structure:
 #### Last Battery Metrics
  - Last Battery Metrics can be obtained using the following API:
  ```bash
-    curl https://apiplatform.intellicar.in/api/standard/getlastbatterymetrics \
+    curl https://apiplatform.intellicar.in/api/standard/getlatestcan \
         --header 'Content-Type: application/json' \
         --data '{"token": "<token>", "vehicleno": "<vehicleno>"}'
  ```

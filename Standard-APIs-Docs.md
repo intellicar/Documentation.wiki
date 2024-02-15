@@ -383,10 +383,10 @@ Reponse bodies conform to the following structure:
        "msg": "<msg>"
     }
  ```
-### Battery Information
+### CAN Information
 **Restricted/Subject to availability of CAN data**
-#### Last Battery Metrics
- - Last Battery Metrics can be obtained using the following API:
+#### Last CAN Metrics
+ - Last CAN Metrics can be obtained using the following API:
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/getlatestcan \
         --header 'Content-Type: application/json' \

@@ -26,7 +26,7 @@
 4. Group name
 5. The list of device types requires changes
 
-## Changes
+
 1. Push URL
 2. Authentication process + Token validity
 3. Push mechanism: Realtime/Batch

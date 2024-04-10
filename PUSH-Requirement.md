@@ -32,3 +32,6 @@
 3. Push mechanism: Realtime/Batch
 4. Complete Data format 
 5. Payment status
+
+## costing 20rs/vehicle
+## initial setup cost 5000

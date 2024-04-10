@@ -33,5 +33,6 @@
 4. Complete Data format 
 5. Payment status
 
-## costing 20₹/vehicle/month (30 sec CAN and GPS)
-## initial setup cost 5000. (Dev setup cost)
+# Standard format
+### costing 20₹/vehicle/month (30 sec CAN and GPS)
+### initial setup cost 5000. (Dev setup cost)

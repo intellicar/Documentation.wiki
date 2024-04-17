@@ -35,7 +35,7 @@
 
 # Standard format
 ### costing 20₹/vehicle/month (30 sec CAN and GPS)
-### initial setup cost 5000. (Dev setup cost)
+### initial setup cost is additional 
 
 # Sample bulk push structure
 Note: CAN data will be dynamic. We will send all parameters we receive and exclude any parameters we don't receive. Multiple vehicles may be present in single push.

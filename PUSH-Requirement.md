@@ -34,6 +34,7 @@
 5. Payment status
 
 [comment]: # Standard format
+
 [comment]: ### costing 20₹/vehicle/month (30 sec CAN and GPS)
 [comment]: ### initial setup cost is an additional 
 

@@ -33,10 +33,7 @@
 4. Complete Data format 
 5. Payment status
 
-[comment]: # Standard format
 
-[comment]: ### costing 20₹/vehicle/month (30 sec CAN and GPS)
-[comment]: ### initial setup cost is an additional 
 
 # Sample bulk push structure
 Note: CAN data will be dynamic. We will send all parameters we receive and exclude any parameters we don't receive. Multiple vehicles may be present in a single push.

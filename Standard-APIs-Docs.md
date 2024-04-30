@@ -451,13 +451,13 @@ Reponse bodies conform to the following structure:
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/immobilize \
          --header 'Content-Type: application/json' \
-         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge>", "token": "<token>" , "immediate": <false|true>}'
+         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge|chargendischarge>", "token": "<token>" , "immediate": <false|true>}'
  ```
  - Response structure:
  ```json
     {
         "status": "SUCCESS|FAILURE",
-        "data": "<Ignition|Crank> Immobilize command sent for Vehicle <vehicleno>",
+        "data": "<Ignition|Crank|can|charge|discharge|chargendischarge> Immobilize command sent for Vehicle <vehicleno>",
         "err": "<err>",
         "msg": "<msg>"
     }
@@ -467,13 +467,13 @@ Reponse bodies conform to the following structure:
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/mobilize \
          --header 'Content-Type: application/json' \
-         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge>", "token": "<token>"}'
+         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge|chargendischarge>", "token": "<token>"}'
  ```
  - Response structure:
  ```json
     {
         "status": "SUCCESS|FAILURE",
-        "data": "<Ignition|Crank> Mobilize command sent for Vehicle <vehicleno>",
+        "data": "<Ignition|Crank|can|charge|discharge|chargendischarge> Mobilize command sent for Vehicle <vehicleno>",
         "err": "<err>",
         "msg": "<msg>"
     }

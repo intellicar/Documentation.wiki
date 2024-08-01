@@ -58,6 +58,7 @@ Note: CAN data will be dynamic. We will send all parameters we receive and exclu
             "vehicleNo": "KA019988",
             "type": "can",
             "data": {
+                "time": 1696120395000,
                 "allow_charging": 1,
                 "allow_discharging": 1,
                 "battery_voltage": 52.94,

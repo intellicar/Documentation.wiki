@@ -43,7 +43,7 @@ Note: CAN data will be dynamic. We will send all parameters we receive and exclu
 {
     "bulkData": [
         {
-            "vehicleNo": "KA031243",
+            "vehicle_number": "KA031243",
             "type": "gps",
             "data": {
                 "lng": 72.563858,
@@ -55,7 +55,7 @@ Note: CAN data will be dynamic. We will send all parameters we receive and exclu
             }
         },
         {
-            "vehicleNo": "KA019988",
+            "vehicle_number": "KA019988",
             "type": "can",
             "data": {
                 "time": 1696120395000,

@@ -134,7 +134,7 @@ Note: CAN data will be dynamic. We will send all parameters we receive and exclu
 ```
 
 ```
-Realtime GPS
+###Realtime GPS
 {
             "vehicle_number": "KA031243",
             "type": "gps",
@@ -146,9 +146,9 @@ Realtime GPS
                 "lat": 23.117,
                 "speed": 1
             }
-        }
-Realtime CAN
-        {
+        }```
+####Realtime CAN
+       ``` {
             "vehicle_number": "KA019988",
             "type": "can",
             "data": {

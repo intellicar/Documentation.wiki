@@ -451,7 +451,7 @@ Reponse bodies conform to the following structure:
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/immobilize \
          --header 'Content-Type: application/json' \
-         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge|chargendischarge>", "token": "<token>" , "immediate": <false|true>}'
+         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|movement|can|charge|discharge|chargendischarge>", "token": "<token>" , "immediate": <false|true>}'
  ```
  - Response structure:
  ```json
@@ -467,7 +467,7 @@ Reponse bodies conform to the following structure:
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/mobilize \
          --header 'Content-Type: application/json' \
-         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|can|charge|discharge|chargendischarge>", "token": "<token>"}'
+         --data '{"vehicleno":  "<vehicleno>", "type": "<ignition|crank|movement|can|charge|discharge|chargendischarge>", "token": "<token>"}'
  ```
  - Response structure:
  ```json

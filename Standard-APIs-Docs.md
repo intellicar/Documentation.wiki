@@ -221,6 +221,7 @@ Reponse bodies conform to the following structure:
        "msg": "<msg>"
     }
  ```
+note:- mobili:- 0 - mobilized, 1 - Immobilized
 #### Location History
  - Location history can be obtained using the following API:
  ```bash

@@ -13,7 +13,7 @@
     "vehicleno":"KA03MF8135",
     "starttime":164458163800,
     "endtime": 1676117638000,
-    "cmds":[ "lock", "unlock"],
+    "cmds":["GPS","can","lock", "unlock"],
     "phone_publickey":"DB6745BB159E85EEC52D356C36035D1E0968928391AAACFFC72C092E47C05549"
 }
 ```

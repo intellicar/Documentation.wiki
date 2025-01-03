@@ -216,8 +216,8 @@ Reponse bodies conform to the following structure:
            "heading": "<heading>",
            "ignstatus": "<ignition-status>",
            "mobili": "<mobility-status>"
-           "dout_1":<int>,
-           "dout_2":<int>,
+           "dout_1":"<int>",
+           "dout_2":"<int>",
        },
        "err": "<err>",
        "msg": "<msg>"

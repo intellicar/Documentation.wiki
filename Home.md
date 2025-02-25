@@ -35,3 +35,7 @@
    * [Real time Single beacon Data Pusher](https://github.com/intellicar/Documentation/wiki/API-Integration-for-Real-time-data-push-from-Intellicar)
    * [Batch Data Pusher at Interval](https://github.com/intellicar/Documentation/wiki/API-Integration-for-Batch-data-push-from-Intellicar)
 ***
+
+## Mosfet Control Documentation
+   * [Mosfet Control](https://github.com/intellicar/Documentation/wiki/Mosfet-Control)
+***  

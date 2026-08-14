@@ -637,7 +637,7 @@ note:- mobili:- 0 - mobilized, 1 - Immobilized
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/lock \
         --header 'Content-Type: application/json' \
-        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]'
+        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]}'
  ```
  - Response structure:
  ```json
@@ -661,7 +661,7 @@ note:- mobili:- 0 - mobilized, 1 - Immobilized
  ```bash
     curl https://apiplatform.intellicar.in/api/standard/unlock \
         --header 'Content-Type: application/json' \
-        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]'
+        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"]}'
  ```
  - Response structure:
  ```json

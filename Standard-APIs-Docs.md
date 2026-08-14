@@ -681,5 +681,31 @@ note:- mobili:- 0 - mobilized, 1 - Immobilized
     }
  ``` 
 
+ ### Vehicles Alerts/Alarms Info 
+ - vehicles alarm/alert info can be fetched using the following API:
+ ```bash
+    curl https://apiplatform.intellicar.in/api/standard/alarms \
+        --header 'Content-Type: application/json' \
+        --data '{"token": "<token>", "vehicleno": ["<vehicleno>", "<vehicleno>", "<vehicleno>"],"starttime": "<epoch-utc>", "endtime": "<epoch-utc>", "alarmtypes": ["<alarmtype>", "<alarmtype>"]}'
+ ```
+ - Response structure:
+ ```json
+    {
+       "status": "SUCCESS|FAILURE",
+       "data": {
+          "vehicleno": [
+             "<alert_details>",
+             "<alert_details>"
+          ],
+          "vehicleno": [
+             "<alert_details>",
+             "<alert_details>"
+          ]
+       },
+       "err": "<err>",
+       "msg": "<msg>"
+    }
+ ``` 
+
 
  
